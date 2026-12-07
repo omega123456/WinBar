@@ -1,0 +1,70 @@
+lockfileVersion: '9.0'
+
+settings:
+  autoInstallPeers: true
+  excludeLinksFromLockfile: false
+
+importers:
+
+  .:
+    devDependencies:
+      tdeck:
+        specifier: ^1.1.0
+        version: 1.1.0
+
+packages:
+
+  date-fns@4.4.0:
+    resolution: {integrity: sha512-+1UMbeh68lH1SegH83CGWwpb6OHHbpSgr3+s5Eww5M4CAgswBpoWS0AjTOfEJ33HiYKz1hdj/KTFprzXHmq/6w==}
+
+  tdeck@1.1.0:
+    resolution: {integrity: sha512-D6Ovw6nizsrUylF+WYqAU3PNGz8WDmt2hyFdfIQB7vmTK4WMYWdVZQUrJwzbq4StHHPEyw03spnrLpaQvBFbow==}
+    engines: {node: '>=22.18'}
+    hasBin: true
+    peerDependencies:
+      '@jest/reporters': '>=29'
+      '@playwright/test': '>=1.40'
+      vitest: '>=3'
+    peerDependenciesMeta:
+      '@jest/reporters':
+        optional: true
+      '@playwright/test':
+        optional: true
+      vitest:
+        optional: true
+
+  txml@6.0.3:
+    resolution: {integrity: sha512-LpgQIn4huTMpHdBqo9zUYj0lxksvh5epthFh/DoZ4FAd868kkuz31rAzrs41MOPneAWfuSCbBa0+lwxT4p/ZQg==}
+    engines: {node: '>=18.0.0'}
+
+  valibot@1.6.0:
+    resolution: {integrity: sha512-r8Cpu38zehdfONp8KbtWDDAFR3S3sklmSm0hAn61yC5WUKJvMr4LTds+c3kQqkjw4bKliHlo29doqZk0mbiTXQ==}
+    peerDependencies:
+      typescript: '>=5'
+    peerDependenciesMeta:
+      typescript:
+        optional: true
+
+  yaml@2.9.1:
+    resolution: {integrity: sha512-3NxN8+78OdzbT7C/WjGsyfPAtJaN3FNDsWxv7Y7mcDsT/oOmgW8BpyQQFFBnvZE3j9Y2Sdz1ULFLezL7Eb2yFw==}
+    engines: {node: '>= 14.6'}
+    hasBin: true
+
+snapshots:
+
+  date-fns@4.4.0: {}
+
+  tdeck@1.1.0:
+    dependencies:
+      date-fns: 4.4.0
+      txml: 6.0.3
+      valibot: 1.6.0
+      yaml: 2.9.1
+    transitivePeerDependencies:
+      - typescript
+
+  txml@6.0.3: {}
+
+  valibot@1.6.0: {}
+
+  yaml@2.9.1: {}

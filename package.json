@@ -1,0 +1,7 @@
+{
+  "name": "winbar-tests",
+  "private": true,
+  "devDependencies": {
+    "tdeck": "^1.1.0"
+  }
+}

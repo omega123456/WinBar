@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=./node_modules/tdeck/schema/config.json
+title: WinBar
+suites:
+  swift:
+    runner: Swift Testing
+    command: [./scripts/coverage.sh, --xunit-output, test-results/junit.xml]
+    results:
+      format: junit
+      path: test-results/junit*.xml
+    coverage:
+      format: llvm-json
+      path: .build/xcode/coverage.json
+      gates:
+        lines: 90
+    failureLocation: "(?<file>[\\w/.-]+\\.swift):(?<line>\\d+)"

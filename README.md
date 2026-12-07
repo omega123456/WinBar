@@ -89,6 +89,14 @@ To check the self-test of the pure logic (it exits before any UI, and a failure 
 swift run WinBar --self-test
 ```
 
+To run the full test suite with coverage in a terminal dashboard ([tdeck](https://www.npmjs.com/package/tdeck), needs Node.js 22.18 or later and pnpm):
+
+```sh
+./scripts/tdeck.sh
+```
+
+It installs tdeck if needed, runs the tests with coverage (`scripts/coverage.sh`), shows live progress, lists failures and the files below the 90% line gate, and writes `test-results/tdeck-report.json`. It fails if line coverage is below 90%.
+
 ## Permissions
 
 On first run, macOS asks for these permissions:
